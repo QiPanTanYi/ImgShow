@@ -65,11 +65,6 @@ pnpm install
 imgshow-viewer/
 ├── imgshow/                    # 📂 图片存放目录（自动扫描）
 │   ├── images/                 # 示例文件夹
-│   ├── petDetail/
-│   ├── petList/
-│   ├── petRegister/
-│   ├── qImg/
-│   └── webImg/
 │
 ├── src/                        # 前端源码
 │   ├── App.vue                 # 根组件
